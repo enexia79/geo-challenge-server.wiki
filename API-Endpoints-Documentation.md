@@ -1,1 +1,1 @@
-* [user/](http://htmlpreview.github.com?http://github.com/enexia79/geo-challenge-server/wiki/gapi/geochallenge/UserController.html)
+* [user/](http://enexia.com/geo-challenge-server-api-docs/geochallenge/UserController.html)
